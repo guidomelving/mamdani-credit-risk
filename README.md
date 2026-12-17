@@ -2,17 +2,6 @@
 
 Program Python yang menilai risiko kredit 50 pengaju pinjaman dengan sistem inferensi fuzzy Model Mamdani, lalu memilih 10 pengaju dengan skor risiko terkecil. Seluruh tahap fuzzy (fungsi keanggotaan, inferensi, dan defuzzification) ditulis manual tanpa library fuzzy seperti scikit-fuzzy atau simpful. Dibuat untuk Tugas Besar SubCLO-3 (Reasoning): Fuzzy Systems, Kasus 1, mata kuliah CSI-2E3 Kecerdasan Buatan, Semester Ganjil 2026/2027, S1 Data Sains, Universitas Telkom.
 
-## Anggota Kelompok
-
-Kelompok [KELOMPOK], kelas [KELAS].
-
-| Nama | NIM |
-|---|---|
-| [NAMA 1] | [NIM 1] |
-| [NAMA 2] | [NIM 2] |
-| [NAMA 3] | [NIM 3] |
-| [NAMA 4] | [NIM 4] |
-
 ## Desain Sistem Fuzzy
 
 | Tahap | Metode | Fungsi |
@@ -138,5 +127,5 @@ Peringkat |   ID   |  Gaji (jt/bln) |  Cicilan (%) |  Skor Risiko (CoG)
 ## Referensi
 
 - Mamdani, E. H., & Assilian, S. (1975). An experiment in linguistic synthesis with a fuzzy logic controller. *International Journal of Man-Machine Studies, 7*(1), 1–13.
-- Suyanto. (2022). *Fuzzy Systems* [Materi kuliah CSI-2E3 Kecerdasan Buatan, pekan 12–13]. S1 Data Sains, Fakultas Informatika, Universitas Telkom.
+- Suyanto. (2022). *Fuzzy Systems* [Materi kuliah CSI-2E3 Kecerdasan Buatan, pekan 12–13]. S1 Sains Data, Fakultas Informatika, Universitas Telkom.
 - Zadeh, L. A. (1965). Fuzzy sets. *Information and Control, 8*(3), 338–353.
